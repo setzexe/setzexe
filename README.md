@@ -1,10 +1,10 @@
 
   
-# Hi, I'm setzexe (^^)/
+# Hi (^_^)/ 
 
-I am a Cybersecurity student with a lifelong interest in computing, tech infrastructure & aesthetics, and the vast world of digital systems. Currently learning and exploring the digital world for knowledge on cyber and all cool tech based things.
+I'm setzexe, a Cybersecurity student with a lifelong interest in computing, tech infrastructure & aesthetics, and the vast world of digital systems. Currently learning and exploring the digital world for knowledge on cyber and all pretty & cool tech based things.
 
-## What am I up too?
+## Currently up to . . .
 * Studying Cybersecurity in university
 * Building **Cyberseverance** (My Cybersecurity & Creative Tech Brand)
 * Learning Mandarin & exploring global culture / tech ecosystems
@@ -13,10 +13,10 @@ I am a Cybersecurity student with a lifelong interest in computing, tech infrast
 
 ## Tech Stack & Tools
 
-Python · Linux · SQL · HTML/CSS · Wireshark · Bash · Git/GitHub · Flask · C++ · Java
+Python · Linux · AWS · Docker Compose · SQL · HTML/CSS · Wireshark · Bash · Git/GitHub · Flask · C++ · Java
 
-## Wanna connect?
+## Where else to find you?!
+
 * Email: setzexe@gmail.com
-* Linkedin: www.linkedin.com/in/ryan-setzer
 * Discord: s6tz
 * My personal site / more info: [Neocities](https://setz.neocities.org)
