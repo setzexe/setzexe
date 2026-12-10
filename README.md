@@ -15,7 +15,7 @@ I'm setzexe, a Cybersecurity student with a lifelong interest in computing, tech
 
 Python · Linux · AWS · Docker Compose · SQL · HTML/CSS · Wireshark · Bash · Git/GitHub · Flask · C++ · Java
 
-## Where else to find you?!
+## Where should I contact setz?
 
 * Email: setzexe@gmail.com
 * Discord: s6tz
